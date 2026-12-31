@@ -6,7 +6,7 @@ On Ubuntu with Vivado 2024.2, open a terminal in this repository and set up the 
 
 ```bash
 source /path/to/Vivado/2024.2/settings64.sh
-xvlog -sv src/simple_alu.sv tb/simple_alu_tb.sv
+xvlog -sv simple_alu/src/simple_alu.sv simple_alu/tb/simple_alu_tb.sv
 xelab simple_alu_tb -s simple_alu_sim
 xsim simple_alu_sim -runall
 ```
